@@ -1014,3 +1014,10 @@ a:not(.botao) { transition: color .2s; }
 .passos-lp span { grid-column: 2; }
 @media (min-width: 861px) { .passos-lp span { grid-column: 1; } }
 .salas-lp figcaption { line-height: 1.55; }
+/* Abertura da pagina de anuncio: texto + retrato em telas largas */
+.hero-lp-foto { display: none; margin: 0; }
+@media (min-width: 861px) {
+  .topo-lp .envoltorio { display: grid; grid-template-columns: minmax(0, 60fr) minmax(0, 40fr); gap: clamp(2rem, 5vw, 5rem); align-items: center; }
+  .hero-lp-foto { display: block; justify-self: end; width: 100%; max-width: 24rem; aspect-ratio: 4 / 5; border-radius: var(--raio); overflow: hidden; background: var(--bege); box-shadow: inset 0 0 0 1px var(--linha); }
+  .hero-lp-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
+}
