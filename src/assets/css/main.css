@@ -1021,3 +1021,22 @@ a:not(.botao) { transition: color .2s; }
   .hero-lp-foto { display: block; justify-self: end; width: 100%; max-width: 24rem; aspect-ratio: 4 / 5; border-radius: var(--raio); overflow: hidden; background: var(--bege); box-shadow: inset 0 0 0 1px var(--linha); }
   .hero-lp-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
 }
+/* Reformulacao da pagina de anuncio */
+@media (min-width: 861px) { .passos-4 { grid-template-columns: repeat(4, 1fr); column-gap: 2rem; } }
+.quem-lp { display: grid; gap: 1.5rem 2.5rem; align-items: center; }
+.quem-lp-foto { margin: 0; width: 9rem; aspect-ratio: 1; border-radius: 50%; overflow: hidden; background: var(--bege); }
+.quem-lp-foto img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; display: block; }
+@media (min-width: 861px) { .quem-lp { grid-template-columns: 9rem 1fr; } }
+.quem-lp h2 { margin-bottom: .6rem; }
+.quem-lp .nome-anuncio { font-family: var(--serif); font-size: 1.35rem; color: var(--verde); margin: 0 0 .15rem; }
+.quem-lp .reg-anuncio { font-family: var(--sans); font-size: .78rem; letter-spacing: .1em; text-transform: uppercase; color: var(--tinta-2); margin: 0 0 .9rem; }
+.credenciais-lp { list-style: none; margin: 0; padding: 0; max-width: 46rem; }
+.credenciais-lp li { position: relative; padding: .35rem 0 .35rem 1.25rem; font-size: var(--t-base); color: var(--tinta); line-height: 1.5; }
+.credenciais-lp li::before { content: ""; position: absolute; left: 0; top: .95rem; width: .45rem; height: 1px; background: var(--terra); }
+.duvidas-lp { margin: 0; max-width: 60rem; border-top: 1px solid var(--linha-forte); }
+.duvidas-lp dt { font-family: var(--serif); font-weight: 500; font-size: 1.15rem; color: var(--verde); padding: 1.3rem 0 .4rem; }
+.duvidas-lp dd { margin: 0; padding: 0 0 1.3rem; font-size: var(--t-base); color: var(--tinta); line-height: 1.6; border-bottom: 1px solid var(--linha); max-width: 62ch; }
+@media (min-width: 861px) {
+  .passos-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; row-gap: .5rem; max-width: 60rem; }
+  .passos-lp li { align-items: start; align-content: start; }
+}
