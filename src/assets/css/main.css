@@ -1040,3 +1040,4 @@ a:not(.botao) { transition: color .2s; }
   .passos-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 3rem; row-gap: .5rem; max-width: 60rem; }
   .passos-lp li { align-items: start; align-content: start; }
 }
+.grupo-meio { margin-top: 1.9rem; }
