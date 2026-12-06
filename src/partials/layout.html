@@ -30,11 +30,11 @@
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-{{> cabecalho}}
+{{#if page.layoutAnuncio}}{{> cabecalho-anuncio}}{{else}}{{> cabecalho}}{{/if}}
 <main id="conteudo" tabindex="-1">
 {{{content}}}
 </main>
-{{> rodape}}
+{{#if page.layoutAnuncio}}{{> rodape-anuncio}}{{else}}{{> rodape}}{{/if}}
 {{#unless page.semFlutuante}}<a class="flutuante" href="{{{links.waGeral}}}" {{{links.waAttrs}}}>{{#if links.temWhatsapp}}{{> icone-whatsapp}}{{else}}{{> icone-mensagem}}{{/if}}<span class="rotulo">{{#if links.temWhatsapp}}WhatsApp{{else}}Fale comigo{{/if}}</span></a>{{/unless}}
 <script src="/assets/js/main.js?v={{build.v}}" defer></script>
 {{#if page.script}}<script type="module" src="/assets/js/{{page.script}}?v={{build.v}}"></script>{{/if}}
