@@ -984,3 +984,33 @@ a:not(.botao) { transition: color .2s; }
 .topo-anuncio .envoltorio { display: flex; align-items: center; justify-content: flex-start; gap: .85rem; }
 .retrato-topo { width: 2.75rem; height: 2.75rem; border-radius: 50%; object-fit: cover; flex: 0 0 auto; box-shadow: 0 0 0 1px var(--linha); }
 .formacao-rodape { font-size: var(--t-s); opacity: .85; max-width: 60ch; }
+/* Refino da pagina de anuncio */
+.nota-topo { font-family: var(--sans); font-size: .85rem; color: var(--tinta-2); margin: 1.1rem 0 0; max-width: 44ch; }
+@media (min-width: 861px) {
+  .checklist-curta { max-width: 56rem; columns: 2; column-gap: 3rem; }
+  .checklist-curta li { break-inside: avoid; }
+}
+.passos-lp { list-style: none; margin: 0 0 1.4rem; padding: 0; counter-reset: passo; display: grid; gap: 0; max-width: 56rem; border-top: 1px solid var(--linha-forte); }
+.passos-lp li { counter-increment: passo; display: grid; grid-template-columns: 2.4rem 1fr; column-gap: 1rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid var(--linha); }
+.passos-lp li::before { content: counter(passo, decimal-leading-zero); font: 500 .8rem var(--sans); letter-spacing: .08em; color: var(--terra); }
+.passos-lp strong { display: block; font-family: var(--serif); font-weight: 500; font-size: 1.12rem; color: var(--verde); margin-bottom: .15rem; }
+.passos-lp span { font-size: var(--t-base); color: var(--tinta); line-height: 1.5; }
+.passos-lp + .nota { max-width: 56ch; }
+@media (min-width: 861px) {
+  .passos-lp { grid-template-columns: repeat(3, 1fr); column-gap: 2.5rem; border-top: 0; }
+  .passos-lp li { grid-template-columns: 1fr; border-top: 1px solid var(--linha-forte); border-bottom: 0; padding-top: 1.1rem; }
+  .passos-lp li::before { margin-bottom: .6rem; }
+}
+/* Barra fixa de WhatsApp no celular */
+.barra-wa { display: none; }
+@media (max-width: 700px) {
+  .barra-wa { display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 50;
+    padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom));
+    background: rgba(250, 250, 248, .94); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+    border-top: 1px solid var(--linha); }
+  .barra-wa .botao { display: block; width: 100%; text-align: center; }
+  .rodape-anuncio { padding-bottom: 6.5rem; }
+}
+.passos-lp span { grid-column: 2; }
+@media (min-width: 861px) { .passos-lp span { grid-column: 1; } }
+.salas-lp figcaption { line-height: 1.55; }
