@@ -88,6 +88,7 @@ const links = {
   waProfissional: wa(msg.profissional, 'Encaminhamento para avaliação neuropsicológica'),
   waAtendimento: wa(msg.atendimento, 'Atendimento psicológico'),
   waGeral: wa(msg.geral, 'Contato pelo site'),
+  waAnuncio: wa(msg.anuncio, 'Avaliação neuropsicológica'),
   instagram: site.instagram ? `https://www.instagram.com/${site.instagram.replace(/^@/, '')}/` : '',
   whatsappFormatado: temWhatsapp ? formatPhone(digits) : '',
   temEnderecos: enderecos.length > 0,
